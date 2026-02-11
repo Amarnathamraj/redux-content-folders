@@ -1,0 +1,17 @@
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    padding: 10px;
+    background-color: rgba(150, 197, 245, 0.267);
+}
+.nav-link{
+    text-decoration: none;
+    color: rgb(170, 122, 243);
+}
+.nav-link.active{
+    color:red;
+    border-bottom: 2px solid red;
+    font-size: 16px;
+}
